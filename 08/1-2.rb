@@ -1,3 +1,5 @@
+# Alternative solutions: use TSort#strongly_connected_components, not faster, but less code
+
 def part1(input, connections = 1000)
   points = parse(input)
   sorted_edges = all_distances(points).sort_by(&:last)[0..connections - 1]
